@@ -1,0 +1,6 @@
+{
+  "name": "Taller Automotriz Precision",
+  "description": "Aplicación web para gestionar servicios de un taller automotriz con registro de clientes, vehículos, procedimientos, productos y sincronización directa con Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
